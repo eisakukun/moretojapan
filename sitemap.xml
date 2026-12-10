@@ -505,6 +505,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://moretojapan.com/phrases/omizu-kudasai/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://moretojapan.com/phrases/dochira-kara-desu-ka/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
