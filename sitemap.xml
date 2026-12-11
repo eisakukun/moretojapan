@@ -510,6 +510,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://moretojapan.com/phrases/kotoshi-mo-yoroshiku/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://moretojapan.com/phrases/kochira-koso/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
