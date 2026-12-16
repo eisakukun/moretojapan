@@ -550,6 +550,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://moretojapan.com/phrases/chotto-toorimasu/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://moretojapan.com/phrases/odaijini/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
